@@ -31,7 +31,7 @@
 | address  | string      |    not null|
  |img     | string      |   not null |
  |rating| integer      |   default: 0 |
- |ratingCouts| integer      |   default: 0 |
+ |ratingCounts| integer      |   default: 0 |
 |description| string      |   not null |
 
 
