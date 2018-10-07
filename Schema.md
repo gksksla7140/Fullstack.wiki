@@ -66,7 +66,8 @@
 |electricity    | boolean      |   default: false|
 |kitchen    | boolean      |   default: false|
 
-##city
+## city
+
 | Column Name  |  Data Type   |  Details  |
 | ------------- |:-------------:| -----:|
 | id           | integer   | not null, primary key|
